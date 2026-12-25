@@ -1,0 +1,7 @@
+{
+  "name": "shakhabeet",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node shakhabeet.js --online" },
+  "engines": { "node": ">=18" }
+}
